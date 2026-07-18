@@ -1,0 +1,63 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Masrur Hoque
+Student ID: 24341171
+Assignment: 01
+Date: 19 July, 2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[ ] ChatGPT
+[yes] GitHub Copilot
+[ yes] Google Gemini
+[ ] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[yes] Learning/understanding concepts
+[yes] Debugging my code
+[yes] Generating code snippets
+[ ] Writing text content
+[yes] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+I used GitHub Copilot to help review and improve the Flutter assignment app. It assisted with implementing the navigation drawer flow, setting up the broadcast receiver and battery receiver screens, fixing Android broadcast registration issues for newer Android versions, resolving the video playback error, and helping make the custom broadcast receiver update the UI correctly after sending a message.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: lib/main.dart Section: app theme and app entry point
+File: lib/screens/home_screen.dart Section: drawer navigation and broadcast flow UI
+File: lib/screens/custom_broadcast_receiver_screen.dart Section: custom broadcast send/receive logic and UI update
+File: lib/screens/video_screen.dart Section: video player setup and playback handling
+File: android/app/src/main/kotlin/com/example/assignment2/assignment2/MainActivity.kt Section: native broadcast receiver registration and message handling
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: Masrur
+Date: 19 July,2026
+
+============================================================
+
+============================================================
